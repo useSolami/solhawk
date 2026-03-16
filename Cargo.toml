@@ -1,0 +1,27 @@
+[package]
+name = "solhawk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+bincode = "1"
+borsh = "1"
+bs58 = "0.5"
+chrono = "0.4.44"
+dirs = "6"
+teloxide = { version = "0.13", features = ["macros"] }
+rustls = { version = "0.23", features = ["ring"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json"] }
+serde_yaml = "0.9"
+sol-parser-sdk = "0.2.2"
+sol-trade-sdk = { git = "https://github.com/civa/sol-trade-sdk.git", branch = "feat/add-solami" }
+solana-client = "3"
+solana-commitment-config = "3"
+solana-sdk = "3"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

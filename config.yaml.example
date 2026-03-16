@@ -1,0 +1,22 @@
+rpc_url: "https://ams.rpc.solami.fast/sol"
+rpc_key: ""
+swqos_key: ""
+jup_api_key: ""
+grpc_endpoint: "https://ams.grpc.solami.fast"
+grpc_x_token: ""
+private_key: ""
+buy_amount_sol: 0.02
+# buy_mode: "fixed" 
+# buy_ratio: 0.5
+# buy_max_sol: 0.1
+slippage_bps: 3000
+tip_amount: 0.001
+copy_trade_addresses: []
+copy_trade_sell_mode: "copy_only"
+whitelisted_creators: []
+whitelisted_creator_sell_secs: 30
+# stop_loss_pct: 50 #0 to disable
+# take_profit_pct: 100  
+telegram_bot_token: ""
+telegram_chat_ids:           
+  - 12345678
